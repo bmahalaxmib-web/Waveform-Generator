@@ -1,0 +1,42 @@
+----------------------------------------
+          SQUARE WAVE TEST
+----------------------------------------
+TIME=110 ns | WAVE=0 | PHASE=1000 | OUTPUT=  0 (0x00)
+TIME=130 ns | WAVE=0 | PHASE=2000 | OUTPUT=  0 (0x00)
+TIME=150 ns | WAVE=0 | PHASE=3000 | OUTPUT=  0 (0x00)
+...
+TIME=250 ns | WAVE=0 | PHASE=8000 | OUTPUT=255 (0xff)
+TIME=270 ns | WAVE=0 | PHASE=9000 | OUTPUT=255 (0xff)
+
+----------------------------------------
+         SAWTOOTH WAVE TEST
+----------------------------------------
+TIME=1110 ns | WAVE=1 | OUTPUT= 16
+TIME=1130 ns | WAVE=1 | OUTPUT= 32
+TIME=1150 ns | WAVE=1 | OUTPUT= 48
+TIME=1170 ns | WAVE=1 | OUTPUT= 64
+...
+
+----------------------------------------
+          TRIANGLE WAVE TEST
+----------------------------------------
+TIME=2110 ns | WAVE=2 | OUTPUT= 16
+TIME=2130 ns | WAVE=2 | OUTPUT= 32
+TIME=2150 ns | WAVE=2 | OUTPUT= 48
+...
+TIME=2270 ns | WAVE=2 | OUTPUT=239
+TIME=2290 ns | WAVE=2 | OUTPUT=223
+...
+
+----------------------------------------
+            SINE WAVE TEST
+----------------------------------------
+TIME=3110 ns | WAVE=3 | OUTPUT=128
+TIME=3130 ns | WAVE=3 | OUTPUT=177
+TIME=3150 ns | WAVE=3 | OUTPUT=218
+TIME=3170 ns | WAVE=3 | OUTPUT=245
+TIME=3190 ns | WAVE=3 | OUTPUT=255
+...
+----------------------------------------
+       SIMULATION COMPLETE
+----------------------------------------
